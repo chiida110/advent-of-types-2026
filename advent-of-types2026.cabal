@@ -62,3 +62,6 @@ common shared
 executable day1
     import:  shared
     main-is: Day1.hs
+executable day2
+    import:  shared
+    main-is: Day2.hs
