@@ -1,0 +1,6 @@
+{
+    // Workaround: vscode-haskell 2.8.3 can't detect ghcup-installed HLS binaries on Windows
+    // (it expects `*~<ver>.exe`, ghcup 0.2.7 names them `*.exe~<ver>`), so it wrongly reports
+    // "HLS does not support GHC 9.10.3". Use the haskell-language-server-wrapper on PATH instead.
+    "haskell.manageHLS": "PATH"
+}
