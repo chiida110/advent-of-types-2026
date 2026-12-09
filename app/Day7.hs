@@ -22,3 +22,11 @@ finv (MkMealy g) =
   where
     s = MkMealy g
     step (MkMealy h) b = h b
+
+-- sは状態のこと
+balanced :: Puzzle Bool Bool
+balanced = MkPuzzle (0 :: Integer) step
+  where
+    step n b =
+      let n' = if b then n + 1 else n - 1
+       in (n' == 0, n')
