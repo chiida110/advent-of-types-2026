@@ -13,8 +13,7 @@ f (MkPuzzle s step) =
   where
     g a =
       let (o, s') = step s a
-       in let mealy = f (MkPuzzle s' step)
-           in (o, mealy)
+       in (o, f (MkPuzzle s' step))
 
 finv :: Mealy i o -> Puzzle i o
 finv (MkMealy g) =
