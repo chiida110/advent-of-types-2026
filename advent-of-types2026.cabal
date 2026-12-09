@@ -77,3 +77,6 @@ executable day5
 executable day6
     import:  shared
     main-is: Day6.hs
+executable day7
+    import:  shared
+    main-is: Day7.hs
